@@ -1858,5 +1858,25 @@
     "ma_30d": 79.28,
     "change_prev_kg": -0.55,
     "change_from_start_kg": -6.9
+  },
+  {
+    "timestamp": "2026-12-11T07:09:27",
+    "date": "2026-12-11",
+    "time": "07:09:27",
+    "weight_kg": 79.6,
+    "weight_lbs": 175.49,
+    "bmi": 25.7,
+    "body_fat_pct": 25.0,
+    "body_water_pct": 51.4,
+    "bone_mass_kg": 3.04,
+    "muscle_mass_kg": 56.64,
+    "visceral_fat": 16.0,
+    "metabolic_age": 1136049336000.0,
+    "physique_rating": 2,
+    "source": "INDEX_SCALE",
+    "ma_7d": 79.51,
+    "ma_30d": 79.29,
+    "change_prev_kg": 0.45,
+    "change_from_start_kg": -6.45
   }
 ]
